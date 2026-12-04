@@ -1,0 +1,50 @@
+FAIL ai-gradient              tidewater-before.html line 21 .hero: violet/purple gradient: radial-gradient(circle at 50% 0%, rgba(139,92,246,.45), transparent 60%)
+     fix: Drop the violet gradient. Use a flat colour from the brand palette.
+FAIL ai-gradient              tidewater-before.html line 23 .hero h1: violet/purple gradient: linear-gradient(90deg, #8b5cf6, #22d3ee)
+     fix: Drop the violet gradient. Use a flat colour from the brand palette.
+FAIL cyan-on-dark             tidewater-before.html line 22 .eyebrow: cyan #22d3ee on a dark page (#0b0b12) with violet
+     fix: Change the dark ground or the cyan accent; pair colours from the brand, not the default dark theme.
+FAIL em-dash                  tidewater-before.html line 71: "Recovery — on your terms"
+     fix: Rewrite with a comma, colon or full stop.
+FAIL eyebrow-label            tidewater-before.html line 38: tracked caps label "Physiotherapy, reimagined" above <h1>
+     fix: Delete the tracked caps label above the heading, or work its words into the heading.
+FAIL glow                     tidewater-before.html line 24 .btn: coloured glow box-shadow: 0 0 24px rgba(139,92,246,.7)
+     fix: Use neutral elevation shadows, or none.
+FAIL gradient-text            tidewater-before.html line 23 .hero h1: gradient clipped to text
+     fix: Set headings and numbers in solid colour.
+FAIL nested-cards             tidewater-before.html line 45: 1 boxed element(s) such as <div class="stat"> inside <div class="card">
+     fix: Flatten: use spacing, type and dividers inside the outer box.
+FAIL overused-font            tidewater-before.html line 20 body: primary face is Inter
+     fix: Pick a face from your typography research that fits the brand; record why in the rationale.
+FAIL overused-font            tidewater-before.html font link: loads Inter
+     fix: Pick a face from your typography research that fits the brand; record why in the rationale.
+FAIL side-stripe              tidewater-before.html line 67: 4px coloured stripe on the left side of <blockquote class="quote"> (a box)
+     fix: Replace the one-side stripe with a full hairline border, a background tint or a label.
+WARN arrow-suffix             tidewater-before.html: 2 links or buttons end with an arrow
+     fix: Let the button say what happens; drop the appended arrow.
+WARN bounce-easing            tidewater-before.html line 24 .btn: overshooting curve cubic-bezier(.68,-0.55,.27,1.55)
+     fix: Use a smooth deceleration (for example cubic-bezier(0.22, 1, 0.36, 1)).
+WARN buzzword                 tidewater-before.html line 6: elevate in "Tidewater Physio | Elevate Your Recovery"
+     fix: Use the audience's own words from your language research.
+WARN buzzword                 tidewater-before.html line 39: unlock in "Unlock your body's full potential"
+     fix: Use the audience's own words from your language research.
+WARN buzzword                 tidewater-before.html line 40: seamless, transform your, to the next level, world-class in "Seamless, world-class care that will transform you"
+     fix: Use the audience's own words from your language research.
+WARN buzzword                 tidewater-before.html line 48: cutting-edge, empower, effortlessly in "Our cutting-edge approach empowers you to move eff"
+     fix: Use the audience's own words from your language research.
+WARN fade-up-everywhere       tidewater-before.html: fade-and-slide-up on 3 elements
+     fix: Keep one orchestrated reveal; let the other sections simply be there.
+WARN icon-tile                tidewater-before.html: 3 rounded icon tiles stacked above headings
+     fix: Set the icon in line with the heading, or drop the tile behind it.
+WARN middot-meta              tidewater-before.html line 69: "Sarah K. · Runner · Verified client"
+     fix: Write the details as a sentence or a small list.
+WARN numbered-markers         tidewater-before.html: 3 standalone 01/02/03 markers
+     fix: Keep 01 / 02 / 03 only if the content really is a sequence.
+WARN radial-halo              tidewater-before.html line 21 .hero: coloured radial haze on a dark page
+     fix: Remove the coloured haze behind the section; let the surface stand on its own.
+WARN same-shadow-everywhere   tidewater-before.html: one shadow on 3 rules (.card, .stat, .quote)
+     fix: Vary elevation by role, or drop the shadow from most boxes.
+WARN violet-accent            tidewater-before.html line 21 .hero: violet/purple colour rgba(139,92,246,.45) (4 uses)
+     fix: Use an accent from the brand's own assets, or record it as an exception if the brand owns it.
+
+11 FAIL, 13 WARN, 0 INFO

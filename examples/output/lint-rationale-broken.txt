@@ -1,0 +1,6 @@
+FAIL assumption           line 48 Decision: Typography system: Evidence leans on 'generally'
+FAIL no-source            line 48 Decision: Typography system: Evidence names no URL and no [R#] source
+FAIL section-unjustified  Page architecture, First visit: no Job:
+FAIL section-unjustified  Page architecture, First visit: no Why here:
+
+4 FAIL, 0 WARN
