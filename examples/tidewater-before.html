@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidewater Physio | Elevate Your Recovery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<!-- Fictional brand. This page is the BEFORE: built the way a generic AI page builder tends to build it. -->
+<style>
+  :root {
+    --bg: #0b0b12;
+    --accent: #8b5cf6;
+    --accent-2: #22d3ee;
+    --card: #151522;
+    --text: #e5e7eb;
+    --radius: 16px;
+    --shadow: 0 10px 30px rgba(0,0,0,.1);
+  }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Inter', system-ui, sans-serif; }
+  .hero { padding: 120px 24px; text-align: center; background: radial-gradient(circle at 50% 0%, rgba(139,92,246,.45), transparent 60%); }
+  .eyebrow { font-size: 12px; text-transform: uppercase; letter-spacing: 0.2em; color: var(--accent-2); }
+  .hero h1 { font-size: 64px; margin: 16px 0; background: linear-gradient(90deg, #8b5cf6, #22d3ee); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .btn { display: inline-block; padding: 14px 28px; border-radius: 999px; background: var(--accent); color: #fff; box-shadow: 0 0 24px rgba(139,92,246,.7); transition: transform .4s cubic-bezier(.68,-0.55,.27,1.55); }
+  .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding: 80px 24px; }
+  .card { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 24px; border: 1px solid #23233a; }
+  .icon { width: 48px; height: 48px; border-radius: 12px; background: #2a1f4d; }
+  .stat { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 16px; border: 1px solid #23233a; }
+  .quote { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); border-left: 4px solid var(--accent); padding: 24px; }
+  .num { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9ca3af; }
+  .meta { font-size: 13px; color: #9ca3af; }
+  .reveal { animation: fadeUp .8s ease both; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+</style>
+</head>
+<body>
+  <section class="hero reveal">
+    <p class="eyebrow">Physiotherapy, reimagined</p>
+    <h1>Unlock your body's full potential</h1>
+    <p>Seamless, world-class care that will transform your recovery and take your movement to the next level.</p>
+    <a class="btn" href="#book">Book a session &rarr;</a>
+  </section>
+
+  <section class="features reveal">
+    <div class="card">
+      <div class="icon"></div>
+      <h3>Expert Care</h3>
+      <p>Our cutting-edge approach empowers you to move effortlessly.</p>
+      <div class="stat"><p>98% satisfaction</p></div>
+    </div>
+    <div class="card">
+      <div class="icon"></div>
+      <h3>Personalized Plans</h3>
+      <p>Every plan is tailored to you.</p>
+    </div>
+    <div class="card">
+      <div class="icon"></div>
+      <h3>Modern Studio</h3>
+      <p>State of the art equipment.</p>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <p class="num">01</p><p>Assess</p>
+    <p class="num">02</p><p>Treat</p>
+    <p class="num">03</p><p>Thrive</p>
+    <blockquote class="quote">
+      <p>Best physio in town. Highly recommend.</p>
+      <p class="meta">Sarah K. &middot; Runner &middot; Verified client</p>
+    </blockquote>
+    <p>Recovery &mdash; on your terms</p>
+    <a href="#team">Meet the team &rarr;</a>
+  </section>
+</body>
+</html>

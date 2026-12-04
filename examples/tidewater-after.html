@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidewater Physio | Physiotherapy in Port Allard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<!-- Fictional brand and town. This page is the AFTER: built from tidewater_design-spec.json.
+     Concept: the plain, sturdy signage of a working harbour. -->
+<style>
+  :root {
+    --background: #eef0ec;
+    --surface: #f8f9f6;
+    --ink: #13253b;
+    --muted: #4a5566;
+    --signal: #f0691d;
+    --signal-hover: #f47f3a;
+    --placeholder: #4e5d64;
+    --rule: #c8cdc6;
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--background); color: var(--ink);
+         font-family: 'Atkinson Hyperlegible', Verdana, sans-serif; font-size: 1.125rem; line-height: 1.6; }
+  h1, h2, h3 { font-family: 'Bitter', Georgia, serif; line-height: 1.1; margin: 0 0 0.5em; }
+  h1 { font-size: clamp(2.4rem, 6vw, 4.4rem); font-weight: 800; max-width: 14ch; letter-spacing: -0.01em; }
+  h2 { font-size: clamp(1.75rem, 3.4vw, 2.2rem); font-weight: 700; }
+  h3 { font-size: 1.4rem; font-weight: 700; }
+  a { color: var(--ink); text-underline-offset: 3px; }
+  a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  footer.booking a:focus-visible, .callbar a:focus-visible { outline-color: var(--background); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+  header.site { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; }
+  .logo { font-family: 'Bitter', Georgia, serif; font-weight: 800; font-size: 1.3rem; color: var(--ink); text-decoration: none; white-space: nowrap; }
+  .call { font-weight: 700; color: var(--ink); min-height: 44px; display: inline-flex; align-items: center; white-space: nowrap; }
+
+  .hero { padding: 40px 0 56px; display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 48px; align-items: end; }
+  .board { background: var(--ink); color: var(--background); padding: 28px 28px 12px; }
+  .board ul { list-style: none; margin: 0; padding: 0; }
+  .board li { font-family: 'Bitter', Georgia, serif; font-weight: 700; font-size: 1.4rem; line-height: 1.25; padding: 0 0 16px; margin: 0 0 16px; border-bottom: 1px solid #3a4b60; }
+  .board li:last-child { border-bottom: 0; margin-bottom: 0; }
+  .hero p { color: var(--muted); max-width: 44ch; font-size: 1.25rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: center; margin-top: 28px; }
+  .book { display: inline-flex; align-items: center; min-height: 52px; background: var(--signal); color: var(--ink);
+          padding: 0 26px; border-radius: 4px; font-weight: 700; text-decoration: none;
+          transition: background-color 200ms var(--ease); }
+  .book:hover { background: var(--signal-hover); }
+  .facts { color: var(--muted); font-size: 1rem; }
+
+  .band { background: var(--placeholder); color: var(--background); min-height: clamp(260px, 38vh, 440px); display: flex; align-items: flex-end; margin: 0; }
+  .band p { margin: 0; padding: 20px 24px; max-width: 1120px; width: 100%; margin: 0 auto; font-size: 1rem; }
+
+  .first-visit { padding: 72px 0; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 28px; }
+  .steps p { color: var(--muted); margin: 0; }
+
+  .conditions { background: var(--surface); padding: 64px 0; }
+  .conditions ul { columns: 2; padding: 0; list-style: none; margin: 24px 0 0; }
+  .conditions li { padding: 12px 0; border-bottom: 1px solid var(--rule); break-inside: avoid; }
+
+  .team { padding: 72px 0; }
+  .people { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px; margin-top: 28px; }
+  .portrait { aspect-ratio: 4 / 5; background: var(--placeholder); color: var(--background); display: flex; align-items: flex-end; padding: 14px; font-size: 0.95rem; margin: 0 0 14px; }
+  .people p { color: var(--muted); margin: 0; }
+  .team blockquote { margin: 48px 0 0; font-family: 'Bitter', Georgia, serif; font-size: 1.5rem; max-width: 34ch; }
+  .team cite { display: block; margin-top: 10px; font-family: 'Atkinson Hyperlegible', Verdana, sans-serif; font-style: normal; font-size: 1rem; color: var(--muted); }
+
+  footer.booking { background: var(--ink); color: var(--background); padding: 64px 0; }
+  footer.booking a { color: var(--background); }
+  footer.booking .book { color: var(--ink); }
+
+  .callbar { display: none; }
+  @media (max-width: 760px) {
+    .steps, .people, .hero { grid-template-columns: 1fr; }
+    .conditions ul { columns: 1; }
+    .logo { font-size: 1.1rem; }
+    .call { font-size: 1rem; }
+    .callbar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; background: var(--ink); }
+    .callbar a { flex: 1; min-height: 56px; display: flex; align-items: center; justify-content: center; color: var(--background); font-weight: 700; }
+    .callbar a.book { color: var(--ink); border-radius: 0; }
+    body { padding-bottom: 56px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .book { transition: none; } }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="logo" href="#">Tidewater Physio</a>
+      <a class="call" href="tel:+10000000000">Call 000 000 0000</a>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Back on the water by spring, not just out of pain</h1>
+        <p>Physiotherapy for sailors, rowers and anyone in Port Allard whose work or weekends depend on their back, shoulders and knees.</p>
+        <div class="actions">
+          <a class="book" href="#book">Book a first assessment</a>
+        </div>
+      </div>
+      <aside class="board" aria-label="Before you book">
+        <ul>
+          <li>No GP referral needed</li>
+          <li>Seen within three working days</li>
+          <li>Open from 7am on weekdays</li>
+        </ul>
+      </aside>
+    </section>
+  </div>
+
+  <figure class="band" aria-label="Photo to be shot: the harbour treatment room">
+    <p>Photo to shoot: the treatment room on Harbour Road, early light through the window onto the boats.</p>
+  </figure>
+
+  <section class="first-visit">
+    <div class="wrap">
+      <h2>What happens at your first visit</h2>
+      <div class="steps">
+        <div><h3>We listen first</h3><p>Forty-five minutes, starting with how it happened and what you need to get back to.</p></div>
+        <div><h3>We test, then explain</h3><p>You leave knowing what is wrong in plain words, not just a diagnosis code.</p></div>
+        <div><h3>You go home with a plan</h3><p>Three or four exercises you can do on a boat deck, and a date to check progress.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="conditions">
+    <div class="wrap">
+      <h2>What we treat most</h2>
+      <ul>
+        <li>Lower back pain from lifting and hauling</li>
+        <li>Rower's ribs and shoulder strain</li>
+        <li>Knee pain on stairs and ladders</li>
+        <li>Recovery after surgery</li>
+        <li>Neck pain from long shifts</li>
+        <li>Sprains and old injuries that never settled</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="team wrap">
+    <h2>Two physios, the same faces every visit</h2>
+    <div class="people">
+      <div>
+        <figure class="portrait" aria-label="Portrait to be shot">Portrait to shoot: Mara, at the treatment table</figure>
+        <h3>Mara Quinn</h3>
+        <p>Backs, hips and recovery after surgery. Rows with the harbour club.</p>
+      </div>
+      <div>
+        <figure class="portrait" aria-label="Portrait to be shot">Portrait to shoot: Tom, outside on the slipway</figure>
+        <h3>Tom Arden</h3>
+        <p>Shoulders, knees and sports injuries. Twelve years treating people who work on the water.</p>
+      </div>
+    </div>
+    <blockquote>
+      <p>She found the problem in my hip when two others only looked at my back.</p>
+      <cite>Placeholder review, to be replaced with a real one with permission</cite>
+    </blockquote>
+  </section>
+
+  <footer class="booking" id="book">
+    <div class="wrap">
+      <h2>Book a first assessment</h2>
+      <p>Harbour Road clinic, open from 7am on weekdays. The price is shown before you confirm.</p>
+      <div class="actions">
+        <a class="book" href="#book-online">Book online</a>
+        <a href="tel:+10000000000">Or call 000 000 0000</a>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="callbar" aria-label="Quick contact">
+    <a href="tel:+10000000000">Call</a>
+    <a class="book" href="#book-online">Book</a>
+  </nav>
+</body>
+</html>

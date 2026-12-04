@@ -1,0 +1,39 @@
+{
+  "brand": "Tidewater Physio (fictional)",
+  "concept": "The plain, sturdy signage of a working harbour",
+  "fonts": {
+    "display": {"family": "Bitter", "source": "https://fonts.google.com/specimen/Bitter", "fallback": "Georgia, serif"},
+    "text": {"family": "Atkinson Hyperlegible", "source": "https://fonts.google.com/specimen/Atkinson+Hyperlegible", "fallback": "Verdana, sans-serif"}
+  },
+  "palette": {
+    "background": "#eef0ec",
+    "surface": "#f8f9f6",
+    "ink": "#13253b",
+    "muted": "#4a5566",
+    "signal": "#f0691d",
+    "signal_hover": "#f47f3a",
+    "placeholder": "#4e5d64",
+    "rule": "#c8cdc6"
+  },
+  "text_pairs": [
+    ["ink", "background"],
+    ["muted", "background"],
+    ["muted", "surface"],
+    ["ink", "signal"],
+    ["ink", "signal_hover"],
+    ["background", "placeholder"],
+    ["background", "ink"]
+  ],
+  "gradients": [],
+  "type_scale": {"ratio": 1.25, "base_px": 18, "h3": "1.4rem", "h2": "clamp(1.75rem, 3.4vw, 2.2rem)", "h1": "clamp(2.4rem, 6vw, 4.4rem)"},
+  "spacing_base_px": 8,
+  "radii": {"control": "4px", "media": "0", "container": "0"},
+  "motion": {
+    "button_hover": "background-color 200ms cubic-bezier(0.22, 1, 0.36, 1)",
+    "reduced_motion": "none"
+  },
+  "tap_target_min_px": 44,
+  "rules": ["signal orange is a fill for booking only, never text on the light ground (2.7:1)"],
+  "pages": {"home": ["hero-with-notice-board", "photo-band", "first-visit", "conditions", "team", "booking", "mobile-callbar"]},
+  "exceptions": []
+}
