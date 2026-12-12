@@ -150,6 +150,9 @@ Exit codes: 0 clean, 2 findings, 1 could not read the input. Tests: `python3 -m 
 
 ## More from the same set
 
+- [claude-ux-laws-audit](https://github.com/MarketingManiac-Farhan/claude-ux-laws-audit):
+  a screen-by-screen UX audit against nine UX laws as the research states them, with a code
+  pre-scan
 - [claude-shopify-geo-skills](https://github.com/MarketingManiac-Farhan/claude-shopify-geo-skills):
   Shopify blog articles AI answer engines can quote
 - [claude-seo-content-skills](https://github.com/MarketingManiac-Farhan/claude-seo-content-skills):
